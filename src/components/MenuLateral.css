@@ -1,0 +1,35 @@
+
+.menu-lateral {
+    width: 235px;
+    min-height: calc(100vh - 70px);
+    background: #142d3b;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.menu-titulo {
+    color: #91a8b3;
+    font-size: 11px;
+    font-weight: 700;
+    margin: 8px 10px 12px;
+}
+
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #d4e0e5;
+    font-size: 14px;
+}
+
+.menu-lateral a:hover,
+.menu-lateral a.active {
+    background: #16a085;
+    color: white;
+}

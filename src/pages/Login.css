@@ -1,0 +1,73 @@
+
+.pagina-login {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #142d3b, #087f68);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.cartao-login {
+    width: 100%;
+    max-width: 410px;
+    background: white;
+    border-radius: 16px;
+    padding: 38px;
+    box-shadow: 0 15px 45px #0002;
+}
+
+.login-logo {
+    width: 65px;
+    height: 65px;
+    border-radius: 16px;
+    background: #e3f5f0;
+    color: #087f68;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 18px;
+}
+
+.cartao-login h1 {
+    text-align: center;
+    color: #142d3b;
+    font-size: 26px;
+}
+
+.cartao-login > p {
+    text-align: center;
+    color: #819099;
+    margin: 8px 0 28px;
+}
+
+.cartao-login .botao {
+    width: 100%;
+}
+
+.mensagem-erro {
+    color: #b91c1c;
+    background: #fee2e2;
+    padding: 11px;
+    border-radius: 7px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.pagina-login {
+    min-height: 100vh;
+    width: 100%;
+    background-image:
+        linear-gradient(
+            rgba(5, 25, 28, 0.35),
+            rgba(5, 25, 28, 0.45)
+        ),
+        url('../imagens/fundo-login.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

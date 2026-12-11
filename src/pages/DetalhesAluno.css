@@ -1,0 +1,35 @@
+
+.detalhes-aluno h1 {
+    color: #142d3b;
+    margin-bottom: 25px;
+}
+
+.cartao-detalhes {
+    max-width: 650px;
+    background: white;
+    border: 1px solid #e5ecef;
+    border-radius: 13px;
+    padding: 28px;
+}
+
+.cartao-detalhes h2 {
+    color: #087f68;
+    margin-bottom: 22px;
+}
+
+.informacoes-aluno {
+    display: grid;
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.informacoes-aluno p {
+    color: #52616b;
+}
+
+.cartao-detalhes a {
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 10px;
+    margin-bottom: 8px;
+}

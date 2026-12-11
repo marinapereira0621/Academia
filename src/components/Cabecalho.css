@@ -1,0 +1,29 @@
+
+.cabecalho {
+    height: 70px;
+    background: white;
+    border-bottom: 1px solid #e5ecef;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #087f68;
+    font-size: 20px;
+}
+
+.botao-sair {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: none;
+    background: transparent;
+    color: #52616b;
+    cursor: pointer;
+    font-size: 14px;
+}

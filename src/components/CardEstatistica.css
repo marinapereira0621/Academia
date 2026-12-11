@@ -1,0 +1,30 @@
+
+.card-estatistica {
+    background: white;
+    border: 1px solid #e5ecef;
+    border-radius: 13px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card-estatistica-topo {
+    display: flex;
+    justify-content: space-between;
+    color: #667781;
+    font-size: 14px;
+}
+
+.card-estatistica strong {
+    font-size: 30px;
+    color: #142d3b;
+}
+
+.card-estatistica small {
+    color: #84939b;
+}
+
+.card-icone {
+    color: #16a085;
+}
