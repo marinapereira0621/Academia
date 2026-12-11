@@ -2,12 +2,10 @@
 import { LogOut, Dumbbell } from 'lucide-react'
 import { supabase } from '../supabase'
 import './Cabecalho.css'
-
 function Cabecalho() {
     async function sair() {
         await supabase.auth.signOut()
     }
-
     return (
         <header className="cabecalho">
             <div className="marca">
@@ -21,5 +19,4 @@ function Cabecalho() {
         </header>
     )
 }
-
 export default Cabecalho

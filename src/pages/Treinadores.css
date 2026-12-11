@@ -3,21 +3,17 @@
     color: #142d3b;
     font-size: 27px;
 }
-
 .pagina-treinadores p {
     color: #819099;
 }
-
 .pagina-treinadores .tabela-container {
     margin-top: 25px;
 }
-
 .pagina-treinadores .acoes-aluno {
     display: flex;
     align-items: center;
     gap: 14px;
 }
-
 .pagina-treinadores .acoes-aluno a,
 .pagina-treinadores .acoes-aluno button {
     color: #087f68;
@@ -25,7 +21,6 @@
     border: none;
     cursor: pointer;
 }
-
 .pagina-treinadores .mensagem-sucesso {
     background: #dcfce7;
     color: #166534;
@@ -33,7 +28,6 @@
     border-radius: 8px;
     margin-top: 15px;
 }
-
 .pagina-treinadores .mensagem-erro-lista {
     background: #fee2e2;
     color: #b91c1c;

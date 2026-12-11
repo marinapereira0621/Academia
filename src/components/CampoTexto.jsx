@@ -1,6 +1,5 @@
 
 import './CampoTexto.css'
-
 function CampoTexto({ label, valor, aoMudar, tipo = 'text', placeholder = '', obrigatorio = true, passo }) {
     return (
         <div className="campo-texto">
@@ -16,5 +15,4 @@ function CampoTexto({ label, valor, aoMudar, tipo = 'text', placeholder = '', ob
         </div>
     )
 }
-
 export default CampoTexto

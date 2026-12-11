@@ -1,8 +1,6 @@
-
 import Cabecalho from './Cabecalho'
 import MenuLateral from './MenuLateral'
 import './Layout.css'
-
 function Layout({ children }) {
     return (
         <div className="estrutura">
@@ -14,5 +12,4 @@ function Layout({ children }) {
         </div>
     )
 }
-
 export default Layout

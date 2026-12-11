@@ -1,6 +1,4 @@
-
 import './CardEstatistica.css'
-
 function CardEstatistica({ titulo, valor, descricao, icone }) {
     return (
         <div className="card-estatistica">
@@ -13,5 +11,4 @@ function CardEstatistica({ titulo, valor, descricao, icone }) {
         </div>
     )
 }
-
 export default CardEstatistica

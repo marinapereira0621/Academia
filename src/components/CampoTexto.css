@@ -5,13 +5,11 @@
     gap: 8px;
     margin-bottom: 17px;
 }
-
 .campo-texto label {
     color: #263746;
     font-size: 14px;
     font-weight: 600;
 }
-
 .campo-texto input {
     width: 100%;
     padding: 13px;
@@ -20,7 +18,6 @@
     outline: none;
     font-size: 14px;
 }
-
 .campo-texto input:focus {
     border-color: #16a085;
     box-shadow: 0 0 0 3px #16a08520;

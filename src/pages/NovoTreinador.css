@@ -6,35 +6,29 @@
     border-radius: 13px;
     padding: 28px;
 }
-
 .formulario-treinador h1 {
     color: #142d3b;
     font-size: 25px;
 }
-
 .formulario-treinador > p {
     color: #819099;
     margin: 8px 0 25px;
 }
-
 .formulario-treinador .botoes-formulario {
     display: flex;
     gap: 10px;
     margin-top: 20px;
 }
-
 .formulario-treinador .aviso-erro,
 .formulario-treinador .aviso-sucesso {
     padding: 12px;
     border-radius: 8px;
     margin: 12px 0;
 }
-
 .formulario-treinador .aviso-erro {
     color: #b91c1c;
     background: #fee2e2;
 }
-
 .formulario-treinador .aviso-sucesso {
     color: #166534;
     background: #dcfce7;

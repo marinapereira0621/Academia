@@ -1,40 +1,32 @@
-
 import { useEffect, useState } from 'react'
 import { Users, UserRound, Dumbbell } from 'lucide-react'
 import Layout from '../components/Layout'
 import CardEstatistica from '../components/CardEstatistica'
 import { supabase } from '../supabase'
 import './Dashboard.css'
-
 function Dashboard() {
     const [alunos, setAlunos] = useState(0)
     const [treinadores, setTreinadores] = useState(0)
     const [recentes, setRecentes] = useState([])
-
     async function carregarDados() {
         const { count: totalAlunos } = await supabase
             .from('alunos_academia')
             .select('*', { count: 'exact', head: true })
-
         const { count: totalTreinadores } = await supabase
             .from('treinadores')
             .select('*', { count: 'exact', head: true })
-
         const { data } = await supabase
             .from('alunos_academia')
             .select('*')
             .order('created_at', { ascending: false })
             .limit(5)
-
         setAlunos(totalAlunos || 0)
         setTreinadores(totalTreinadores || 0)
         setRecentes(data || [])
     }
-
     useEffect(() => {
         carregarDados()
     }, [])
-
     return (
         <Layout>
             <div className="pagina-dashboard">
@@ -44,7 +36,6 @@ function Dashboard() {
                         <p>Visão geral da sua academia.</p>
                     </div>
                 </div>
-
                 <div className="grade-estatisticas">
                     <CardEstatistica
                         titulo="Total de alunos"
@@ -65,10 +56,8 @@ function Dashboard() {
                         icone={<Dumbbell size={23} />}
                     />
                 </div>
-
                 <section className="painel-recentes">
                     <h2>Alunos recentes</h2>
-
                     {recentes.length === 0 ? (
                         <p>Nenhum aluno cadastrado ainda.</p>
                     ) : (
@@ -100,5 +89,4 @@ function Dashboard() {
         </Layout>
     )
 }
-
 export default Dashboard

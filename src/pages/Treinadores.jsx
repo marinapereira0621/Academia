@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Plus, Pencil, Trash2 } from 'lucide-react'
@@ -6,47 +5,37 @@ import Layout from '../components/Layout'
 import Botao from '../components/Botao'
 import { supabase } from '../supabase'
 import './Treinadores.css'
-
 function Treinadores() {
     const [treinadores, setTreinadores] = useState([])
     const [mensagem, setMensagem] = useState('')
     const [erro, setErro] = useState('')
-
     async function carregar() {
         const { data, error } = await supabase
             .from('treinadores')
             .select('*')
             .order('nome')
-
         if (error) {
             setErro('Não foi possível carregar os treinadores.')
             return
         }
-
         setTreinadores(data || [])
     }
-
     async function excluir(id) {
         if (!window.confirm('Deseja realmente excluir este treinador?')) return
-
         const { error } = await supabase
             .from('treinadores')
             .delete()
             .eq('id', id)
-
         if (error) {
             setErro('Erro ao excluir treinador.')
             return
         }
-
         setMensagem('Treinador excluído com sucesso!')
         carregar()
     }
-
     useEffect(() => {
         carregar()
     }, [])
-
     return (
         <Layout>
             <div className="pagina-treinadores">
@@ -55,15 +44,12 @@ function Treinadores() {
                         <h1>Treinadores</h1>
                         <p>Gerencie os profissionais da academia.</p>
                     </div>
-
                     <Link to="/treinadores/novo">
                         <Botao><Plus size={17} /> Novo treinador</Botao>
                     </Link>
                 </div>
-
                 {mensagem && <p className="mensagem-sucesso">{mensagem}</p>}
                 {erro && <p className="mensagem-erro-lista">{erro}</p>}
-
                 <div className="tabela-container">
                     <div className="tabela-responsiva">
                         <table>
@@ -93,7 +79,6 @@ function Treinadores() {
                                         </td>
                                     </tr>
                                 ))}
-
                                 {treinadores.length === 0 && (
                                     <tr>
                                         <td colSpan="5">Nenhum treinador cadastrado.</td>
@@ -107,5 +92,4 @@ function Treinadores() {
         </Layout>
     )
 }
-
 export default Treinadores
